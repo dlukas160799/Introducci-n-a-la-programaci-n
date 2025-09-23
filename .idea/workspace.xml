@@ -4,10 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4241c4ef-f346-45d5-ad09-681d9251b647" name="Changes" comment="Se creo la clase persona">
-      <change afterPath="$PROJECT_DIR$/src/com/ercilla/PersonaRegistro.java" afterDir="false" />
+    <list default="true" id="4241c4ef-f346-45d5-ad09-681d9251b647" name="Changes" comment="Se agrego una linea de codigo inservible">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/ercilla/Mensaje.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/ercilla/Mensaje.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -30,6 +28,18 @@
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "dlukas160799"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/dlukas160799/Introducci-n-a-la-programaci-n.git",
+    "accountId": "592f10f0-90c2-42fa-9789-fba12f1745c4"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 5
 }</component>
@@ -74,7 +84,7 @@
       <workItem from="1757680650405" duration="1212000" />
       <workItem from="1757681880182" duration="1068000" />
       <workItem from="1758019509136" duration="7088000" />
-      <workItem from="1758282439216" duration="4961000" />
+      <workItem from="1758282439216" duration="5393000" />
     </task>
     <task id="LOCAL-00001" summary="Creo la clase HolaMundo">
       <option name="closed" value="true" />
@@ -100,7 +110,23 @@
       <option name="project" value="LOCAL" />
       <updated>1758286806879</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Se creo el registro persona">
+      <option name="closed" value="true" />
+      <created>1758287489019</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1758287489019</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Se agrego una linea de codigo inservible">
+      <option name="closed" value="true" />
+      <created>1758287650921</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1758287650921</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -117,7 +143,7 @@
                   <entry key="branch">
                     <value>
                       <list>
-                        <option value="origin/Main" />
+                        <option value="main" />
                       </list>
                     </value>
                   </entry>
@@ -133,6 +159,8 @@
     <MESSAGE value="Creo la clase HolaMundo" />
     <MESSAGE value="SI" />
     <MESSAGE value="Se creo la clase persona" />
-    <option name="LAST_COMMIT_MESSAGE" value="Se creo la clase persona" />
+    <MESSAGE value="Se creo el registro persona" />
+    <MESSAGE value="Se agrego una linea de codigo inservible" />
+    <option name="LAST_COMMIT_MESSAGE" value="Se agrego una linea de codigo inservible" />
   </component>
 </project>
